@@ -4,54 +4,188 @@
   "trich_yeu": "Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn: cửa ngõ giao thương, động lực phát triển logistics vùng biên",
   "phu_de": "(Phát biểu của Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn tại phiên thảo luận Diễn đàn Xúc tiến đầu tư, mở rộng không gian phát triển mới, thúc đẩy logistics vùng biên)",
   "noi_dung": [
-    {"type": "p", "text": "***Kính thưa:*** Lãnh đạo Tỉnh ủy, HĐND, UBND tỉnh Lạng Sơn; lãnh đạo các bộ, ngành Trung ương;"},
-    {"type": "p", "text": "***Kính thưa:*** Quý vị đại biểu, các nhà đầu tư, doanh nghiệp trong và ngoài nước;"},
-    {"type": "p", "text": "***Thưa toàn thể Diễn đàn!***"},
-    {"type": "p", "text": "Thay mặt Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn, tôi trân trọng gửi tới Quý vị đại biểu lời chào trân trọng và lời chúc sức khỏe. Tại phiên thảo luận hôm nay, tôi xin giới thiệu về Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn; vai trò, kết quả nổi bật và định hướng phát triển hạ tầng logistics, cửa khẩu thông minh, cùng những cơ hội đầu tư mà Khu kinh tế đang mở ra."},
-    {"type": "h1", "text": "I. Giới thiệu Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn"},
-    {"type": "p", "text": "Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn được Thủ tướng Chính phủ thành lập năm 2008[^1], với tổng diện tích khoảng 39.400 ha, bao gồm thành phố Lạng Sơn, khu vực Đồng Đăng, Cao Lộc và các địa bàn biên giới liền kề. Đây là một trong những khu kinh tế cửa khẩu được Chính phủ ưu tiên tập trung đầu tư phát triển."},
-    {"type": "p", "text": "Khu kinh tế nằm trên hành lang kinh tế Nam Ninh - Lạng Sơn - Hà Nội - Hải Phòng. Từ cửa khẩu Hữu Nghị đến Hà Nội khoảng 170 km theo cao tốc, đến thành phố Nam Ninh (Quảng Tây, Trung Quốc) khoảng 200 km. Điểm đầu tuyến Xa lộ châu Á AH1 và tuyến đường sắt liên vận quốc tế Hà Nội - Đồng Đăng - Bằng Tường đều đi qua địa bàn, kết nối hàng hóa Việt Nam với Trung Quốc, Trung Á và châu Âu."},
-    {"type": "p", "text": "Hệ thống cửa khẩu trong Khu kinh tế gồm:"},
-    {"type": "dash", "text": "Cửa khẩu quốc tế Hữu Nghị (đường bộ), gồm đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1119-1120, đối diện cửa khẩu Hữu Nghị Quan;"},
-    {"type": "dash", "text": "Cửa khẩu quốc tế Ga Đồng Đăng (đường sắt), đối diện Ga Bằng Tường;"},
-    {"type": "dash", "text": "Cửa khẩu chính Tân Thanh (đường bộ), gồm đường chuyên dụng khu vực mốc 1088/2-1089, đối diện Pò Chài;"},
-    {"type": "dash", "text": "Cửa khẩu chính Cốc Nam (đường bộ), gồm lối thông quan khu vực mốc 1104-1105, đối diện Lũng Nghịu."},
-    {"type": "p", "text": "Cùng với cửa khẩu song phương Chi Ma và các cửa khẩu khác trên tuyến biên giới dài 231 km, các cửa khẩu của Khu kinh tế tạo thành cụm cửa khẩu đường bộ có lưu lượng hàng hóa lớn nhất cả nước với Trung Quốc."},
-    {"type": "h1", "text": "II. Vai trò, tầm quan trọng của Khu kinh tế"},
-    {"type": "p", "text": "Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn giữ vai trò là “con đường ngắn nhất” nối Việt Nam, ASEAN với thị trường Trung Quốc rộng lớn, thể hiện ở năm mặt:"},
-    {"type": "p", "text": "***Thứ nhất, cửa ngõ giao thương chiến lược.*** Phần lớn nông sản, trái cây xuất khẩu của cả nước và nhiều chủng loại ô tô, máy móc, nguyên liệu nhập khẩu đi qua các cửa khẩu của Khu kinh tế. Năm 2026, riêng xe cơ giới nhập khẩu qua Hữu Nghị và Tân Thanh đã đạt gần 39.000 xe[^2]."},
-    {"type": "p", "text": "***Thứ hai, đóng góp lớn cho ngân sách.*** Thu ngân sách từ hoạt động xuất nhập khẩu và phí sử dụng hạ tầng cửa khẩu là nguồn thu chủ lực của tỉnh, tạo nguồn lực tái đầu tư hạ tầng."},
-    {"type": "p", "text": "***Thứ ba, động lực phát triển logistics vùng biên.*** Khu kinh tế là nơi hình thành chuỗi kho bãi, trung tâm logistics, địa điểm kiểm tra tập trung, kết nối đường bộ - đường sắt - cao tốc; là mắt xích quan trọng của hành lang vận tải ASEAN - Trung Quốc - Trung Á - châu Âu."},
-    {"type": "p", "text": "***Thứ tư, địa bàn thí điểm đổi mới quản lý cửa khẩu.*** Các mô hình mới được triển khai đầu tiên tại đây: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị - Hữu Nghị Quan, thông quan xe tự hành AGV, IGV, và Đề án thí điểm cửa khẩu thông minh."},
-    {"type": "p", "text": "***Thứ năm, gắn phát triển kinh tế với quốc phòng, an ninh và đối ngoại.*** Hoạt động tại Khu kinh tế góp phần xây dựng đường biên giới Việt - Trung hòa bình, hữu nghị, hợp tác và phát triển; tạo việc làm, nâng cao đời sống người dân khu vực biên giới."},
-    {"type": "h1", "text": "III. Kết quả nổi bật năm 2026"},
-    {"type": "p", "text": "Từ ngày 01/01/2026 đến ngày 20/11/2026, hoạt động xuất nhập khẩu qua các cửa khẩu trên địa bàn tỉnh duy trì ổn định, thông suốt và tăng trưởng mạnh so với cùng kỳ năm 2025[^2]:"},
-    {"type": "dash", "text": "Thu ngân sách nhà nước đạt 21.003 tỷ đồng, tăng 80%;"},
-    {"type": "dash", "text": "Phương tiện đường bộ làm thủ tục xuất, nhập cảnh đạt 598.679 lượt xe, tăng 20%; phương tiện đường sắt đạt 2.734 chuyến tàu, tăng 12,8%;"},
-    {"type": "dash", "text": "Xe cơ giới mới nhập khẩu đạt 38.936 xe, tăng 67,67%;"},
-    {"type": "dash", "text": "Khoảng 3,79 triệu lượt người qua lại các cửa khẩu."},
-    {"type": "p", "text": "Thu phí sử dụng công trình kết cấu hạ tầng khu vực cửa khẩu 11 tháng năm 2026 đạt 936,15 tỷ đồng, tăng 7%; số nộp ngân sách đạt 899,6 tỷ đồng, bằng 124,9% dự toán[^3]. Hiệu suất thông quan toàn tỉnh trong tháng 11/2026 đạt trung bình khoảng 1.955 lượt xe/ngày."},
-    {"type": "p", "text": "Các mô hình thí điểm đạt kết quả rõ nét: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị - Hữu Nghị Quan đạt 5.924 lượt xe; thông quan xe AGV tại Tân Thanh đạt 1.785 lượt xe; vận hành thử nghiệm thông quan xe IGV ban đêm tại đường chuyên dụng mốc 1119-1120. Công tác đối ngoại được đẩy mạnh với 50 Thư công tác, 09 cuộc hội đàm, 06 đoàn vào và 03 đoàn ra với phía Trung Quốc."},
-    {"type": "h1", "text": "IV. Định hướng phát triển và cơ hội đầu tư"},
-    {"type": "p", "text": "Thời gian tới, Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn tập trung phát triển theo ba trụ cột:"},
-    {"type": "p", "text": "***Một là, hiện đại hóa hạ tầng cửa khẩu và logistics.*** Hoàn thiện hệ thống bãi kiểm tra hàng hóa, bãi chờ, kho ngoại quan, kho lạnh; phát triển các trung tâm logistics, trạm trung chuyển gắn với cửa khẩu như Công viên Logistics Viettel Lạng Sơn, Dự án Bến xe, Trạm trung chuyển hành khách - hàng hóa của Công ty CP Hữu Nghị Xuân Cương."},
-    {"type": "p", "text": "***Hai là, xây dựng cửa khẩu thông minh.*** Triển khai Đề án thí điểm cửa khẩu thông minh: số hóa quy trình khai báo, điều tiết, thông quan; mở rộng vận hành xe tự hành AGV, IGV trên các đường chuyên dụng; kết nối, chia sẻ dữ liệu giữa các lực lượng chức năng và với phía Trung Quốc."},
-    {"type": "p", "text": "***Ba là, mở rộng không gian phát triển và kết nối giao thông.*** Hoàn thiện kết nối cao tốc Hữu Nghị - Chi Lăng, Đồng Đăng - Trà Lĩnh; nâng cấp tuyến đường sắt liên vận; phát triển khu công nghiệp, khu đô thị - dịch vụ trong Khu kinh tế."},
-    {"type": "p", "text": "Chúng tôi đặc biệt kêu gọi đầu tư vào các lĩnh vực:"},
-    {"type": "dash", "text": "Trung tâm logistics, kho bãi, kho lạnh, kho ngoại quan và địa điểm kiểm tra tập trung;"},
-    {"type": "dash", "text": "Hạ tầng khu công nghiệp, chế biến nông sản, gia công lắp ráp hàng xuất khẩu;"},
-    {"type": "dash", "text": "Giải pháp công nghệ cho cửa khẩu thông minh: quản lý bãi, nhận diện phương tiện, xe tự hành, nền tảng dữ liệu;"},
-    {"type": "dash", "text": "Dịch vụ thương mại, tài chính, bảo hiểm, vận tải đa phương thức."},
-    {"type": "p", "text": "Nhà đầu tư vào Khu kinh tế được hưởng các ưu đãi cao nhất theo quy định đối với địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn, cùng cơ chế hỗ trợ “một đầu mối” của Ban Quản lý từ khi tìm hiểu dự án đến khi đi vào hoạt động."},
-    {"type": "p", "text": "***Kính thưa Quý vị đại biểu!***"},
-    {"type": "p", "text": "Với vị trí cửa ngõ, hệ thống cửa khẩu đồng bộ và những kết quả đã đạt được, Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn đang bước vào giai đoạn phát triển mới: từ cửa khẩu truyền thống sang cửa khẩu thông minh, từ điểm trung chuyển hàng hóa sang trung tâm logistics vùng biên."},
-    {"type": "p", "text": "Ban Quản lý Khu kinh tế cam kết tiếp tục cải cách thủ tục hành chính, nâng cao năng lực điều hành, phối hợp chặt chẽ với các lực lượng chức năng và phía Trung Quốc; đồng hành, lắng nghe và kịp thời tháo gỡ khó khăn cho doanh nghiệp, nhà đầu tư theo tinh thần “doanh nghiệp thành công là thành công của chính quyền”."},
-    {"type": "p", "text": "Chúng tôi trân trọng kính mời Quý vị nhà đầu tư, doanh nghiệp đến tìm hiểu, hợp tác và đầu tư tại Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn. Xin kính chúc Quý vị đại biểu sức khỏe, hạnh phúc và thành công. Chúc Diễn đàn thành công tốt đẹp!"},
-    {"type": "center", "text": "**Xin trân trọng cảm ơn!**"}
+    {
+      "type": "p",
+      "text": "***Kính thưa:*** Lãnh đạo Tỉnh ủy, HĐND, UBND tỉnh Lạng Sơn; lãnh đạo các bộ, ngành Trung ương;"
+    },
+    {
+      "type": "p",
+      "text": "***Kính thưa:*** Quý vị đại biểu, các nhà đầu tư, doanh nghiệp trong và ngoài nước;"
+    },
+    {
+      "type": "p",
+      "text": "***Thưa toàn thể Diễn đàn!***"
+    },
+    {
+      "type": "p",
+      "text": "Thay mặt Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn, tôi trân trọng gửi tới Quý vị đại biểu lời chào trân trọng và lời chúc sức khỏe. Tại phiên thảo luận hôm nay, tôi xin giới thiệu về Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn; vai trò, kết quả nổi bật và định hướng phát triển hạ tầng logistics, cửa khẩu thông minh, cùng những cơ hội đầu tư mà Khu kinh tế đang mở ra."
+    },
+    {
+      "type": "h1",
+      "text": "I. Giới thiệu Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn được Thủ tướng Chính phủ thành lập năm 2008[^1], với tổng diện tích khoảng 39.400 ha, bao gồm thành phố Lạng Sơn, khu vực Đồng Đăng, Cao Lộc và các địa bàn biên giới liền kề. Đây là một trong những khu kinh tế cửa khẩu được Chính phủ ưu tiên tập trung đầu tư phát triển."
+    },
+    {
+      "type": "p",
+      "text": "Khu kinh tế nằm trên hành lang kinh tế Nam Ninh - Lạng Sơn - Hà Nội - Hải Phòng. Từ cửa khẩu Hữu Nghị đến Hà Nội khoảng 170 km theo cao tốc, đến thành phố Nam Ninh (Quảng Tây, Trung Quốc) khoảng 200 km. Điểm đầu tuyến Xa lộ châu Á AH1 và tuyến đường sắt liên vận quốc tế Hà Nội - Đồng Đăng - Bằng Tường đều đi qua địa bàn, kết nối hàng hóa Việt Nam với Trung Quốc, Trung Á và châu Âu."
+    },
+    {
+      "type": "p",
+      "text": "Hệ thống cửa khẩu trong Khu kinh tế gồm:"
+    },
+    {
+      "type": "dash",
+      "text": "Cửa khẩu quốc tế Hữu Nghị (đường bộ), gồm đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1119-1120, đối diện cửa khẩu Hữu Nghị Quan;"
+    },
+    {
+      "type": "dash",
+      "text": "Cửa khẩu quốc tế Ga Đồng Đăng (đường sắt), đối diện Ga Bằng Tường;"
+    },
+    {
+      "type": "dash",
+      "text": "Cửa khẩu chính Tân Thanh (đường bộ), gồm đường chuyên dụng khu vực mốc 1088/2-1089, đối diện Pò Chài;"
+    },
+    {
+      "type": "dash",
+      "text": "Cửa khẩu chính Cốc Nam (đường bộ), gồm lối thông quan khu vực mốc 1104-1105, đối diện Lũng Nghịu."
+    },
+    {
+      "type": "p",
+      "text": "Cùng với cửa khẩu song phương Chi Ma và các cửa khẩu khác trên tuyến biên giới dài 231 km, các cửa khẩu của Khu kinh tế tạo thành cụm cửa khẩu đường bộ có lưu lượng hàng hóa lớn nhất cả nước với Trung Quốc."
+    },
+    {
+      "type": "h1",
+      "text": "II. Vai trò, tầm quan trọng của Khu kinh tế"
+    },
+    {
+      "type": "p",
+      "text": "Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn giữ vai trò là “con đường ngắn nhất” nối Việt Nam, ASEAN với thị trường Trung Quốc rộng lớn, thể hiện ở năm mặt:"
+    },
+    {
+      "type": "p",
+      "text": "***Thứ nhất, cửa ngõ giao thương chiến lược.*** Phần lớn nông sản, trái cây xuất khẩu của cả nước và nhiều chủng loại ô tô, máy móc, nguyên liệu nhập khẩu đi qua các cửa khẩu của Khu kinh tế. Năm 2026, riêng xe cơ giới nhập khẩu qua Hữu Nghị và Tân Thanh đã đạt gần 39.000 xe[^2]."
+    },
+    {
+      "type": "p",
+      "text": "***Thứ hai, đóng góp lớn cho ngân sách.*** Thu ngân sách từ hoạt động xuất nhập khẩu và phí sử dụng hạ tầng cửa khẩu là nguồn thu chủ lực của tỉnh, tạo nguồn lực tái đầu tư hạ tầng."
+    },
+    {
+      "type": "p",
+      "text": "***Thứ ba, động lực phát triển logistics vùng biên.*** Khu kinh tế là nơi hình thành chuỗi kho bãi, trung tâm logistics, địa điểm kiểm tra tập trung, kết nối đường bộ - đường sắt - cao tốc; là mắt xích quan trọng của hành lang vận tải ASEAN - Trung Quốc - Trung Á - châu Âu."
+    },
+    {
+      "type": "p",
+      "text": "***Thứ tư, địa bàn thí điểm đổi mới quản lý cửa khẩu.*** Các mô hình mới được triển khai đầu tiên tại đây: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị - Hữu Nghị Quan, thông quan xe tự hành AGV, IGV, và Đề án thí điểm cửa khẩu thông minh."
+    },
+    {
+      "type": "p",
+      "text": "***Thứ năm, gắn phát triển kinh tế với quốc phòng, an ninh và đối ngoại.*** Hoạt động tại Khu kinh tế góp phần xây dựng đường biên giới Việt - Trung hòa bình, hữu nghị, hợp tác và phát triển; tạo việc làm, nâng cao đời sống người dân khu vực biên giới."
+    },
+    {
+      "type": "h1",
+      "text": "III. Kết quả nổi bật năm 2026"
+    },
+    {
+      "type": "p",
+      "text": "Từ ngày 01/01/2026 đến ngày 20/11/2026, hoạt động xuất nhập khẩu qua các cửa khẩu trên địa bàn tỉnh duy trì ổn định, thông suốt và tăng trưởng mạnh so với cùng kỳ năm 2025[^2]:"
+    },
+    {
+      "type": "dash",
+      "text": "Thu ngân sách nhà nước đạt 21.003 tỷ đồng, tăng 80%;"
+    },
+    {
+      "type": "dash",
+      "text": "Phương tiện đường bộ làm thủ tục xuất, nhập cảnh đạt 598.679 lượt xe, tăng 20%; phương tiện đường sắt đạt 2.734 chuyến tàu, tăng 12,8%;"
+    },
+    {
+      "type": "dash",
+      "text": "Xe cơ giới mới nhập khẩu đạt 38.936 xe, tăng 67,67%;"
+    },
+    {
+      "type": "dash",
+      "text": "Khoảng 3,79 triệu lượt người qua lại các cửa khẩu."
+    },
+    {
+      "type": "p",
+      "text": "Thu phí sử dụng công trình kết cấu hạ tầng khu vực cửa khẩu 11 tháng năm 2026 đạt 936,15 tỷ đồng, tăng 7%; số nộp ngân sách đạt 899,6 tỷ đồng, bằng 124,9% dự toán[^3]. Hiệu suất thông quan toàn tỉnh trong tháng 11/2026 đạt trung bình khoảng 1.955 lượt xe/ngày."
+    },
+    {
+      "type": "p",
+      "text": "Các mô hình thí điểm đạt kết quả rõ nét: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị - Hữu Nghị Quan đạt 5.924 lượt xe; thông quan xe AGV tại Tân Thanh đạt 1.785 lượt xe; vận hành thử nghiệm thông quan xe IGV ban đêm tại đường chuyên dụng mốc 1119-1120. Công tác đối ngoại được đẩy mạnh với 50 Thư công tác, 09 cuộc hội đàm, 06 đoàn vào và 03 đoàn ra với phía Trung Quốc."
+    },
+    {
+      "type": "h1",
+      "text": "IV. Định hướng phát triển và cơ hội đầu tư"
+    },
+    {
+      "type": "p",
+      "text": "Thời gian tới, Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn tập trung phát triển theo ba trụ cột:"
+    },
+    {
+      "type": "p",
+      "text": "***Một là, hiện đại hóa hạ tầng cửa khẩu và logistics.*** Hoàn thiện hệ thống bãi kiểm tra hàng hóa, bãi chờ, kho ngoại quan, kho lạnh; phát triển các trung tâm logistics, trạm trung chuyển gắn với cửa khẩu như Công viên Logistics Viettel Lạng Sơn, Dự án Bến xe, Trạm trung chuyển hành khách - hàng hóa của Công ty CP Hữu Nghị Xuân Cương."
+    },
+    {
+      "type": "p",
+      "text": "***Hai là, xây dựng cửa khẩu thông minh.*** Triển khai Đề án thí điểm xây dựng cửa khẩu thông minh tại đường chuyên dụng khu vực mốc 1119-1120 và mốc 1088/2-1089 đã được Thủ tướng Chính phủ phê duyệt[^4], với mục tiêu đến năm 2030 nâng năng lực thông quan lên 3.000 - 3.500 xe/ngày tại khu vực mốc 1119-1120 và 2.000 - 2.500 xe/ngày tại khu vực mốc 1088/2-1089. Hai dự án do doanh nghiệp đầu tư đang được đẩy nhanh: Dự án cửa khẩu thông minh khu vực mốc 1119-1120 (khoảng 866 tỷ đồng) và hạng mục cửa khẩu thông minh trong Dự án Bến xe hàng hóa xuất nhập khẩu cửa khẩu Tân Thanh, ứng dụng mạng 5G Private, xe tự hành IGV, cẩu tự động, camera AI, barie thông minh; phấn đấu vận hành thí điểm trong Quý II/2027[^5]."
+    },
+    {
+      "type": "p",
+      "text": "***Ba là, mở rộng không gian phát triển và kết nối giao thông.*** Hoàn thiện kết nối cao tốc Hữu Nghị - Chi Lăng, Đồng Đăng - Trà Lĩnh; nâng cấp tuyến đường sắt liên vận; phát triển khu công nghiệp, khu đô thị - dịch vụ trong Khu kinh tế."
+    },
+    {
+      "type": "p",
+      "text": "Chúng tôi đặc biệt kêu gọi đầu tư vào các lĩnh vực:"
+    },
+    {
+      "type": "dash",
+      "text": "Trung tâm logistics, kho bãi, kho lạnh, kho ngoại quan và địa điểm kiểm tra tập trung;"
+    },
+    {
+      "type": "dash",
+      "text": "Hạ tầng khu công nghiệp, chế biến nông sản, gia công lắp ráp hàng xuất khẩu;"
+    },
+    {
+      "type": "dash",
+      "text": "Giải pháp công nghệ cho cửa khẩu thông minh: quản lý bãi, nhận diện phương tiện, xe tự hành, nền tảng dữ liệu;"
+    },
+    {
+      "type": "dash",
+      "text": "Dịch vụ thương mại, tài chính, bảo hiểm, vận tải đa phương thức."
+    },
+    {
+      "type": "p",
+      "text": "Nhà đầu tư vào Khu kinh tế được hưởng các ưu đãi cao nhất theo quy định đối với địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn, cùng cơ chế hỗ trợ “một đầu mối” của Ban Quản lý từ khi tìm hiểu dự án đến khi đi vào hoạt động."
+    },
+    {
+      "type": "p",
+      "text": "***Kính thưa Quý vị đại biểu!***"
+    },
+    {
+      "type": "p",
+      "text": "Với vị trí cửa ngõ, hệ thống cửa khẩu đồng bộ và những kết quả đã đạt được, Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn đang bước vào giai đoạn phát triển mới: từ cửa khẩu truyền thống sang cửa khẩu thông minh, từ điểm trung chuyển hàng hóa sang trung tâm logistics vùng biên."
+    },
+    {
+      "type": "p",
+      "text": "Ban Quản lý Khu kinh tế cam kết tiếp tục cải cách thủ tục hành chính, nâng cao năng lực điều hành, phối hợp chặt chẽ với các lực lượng chức năng và phía Trung Quốc; đồng hành, lắng nghe và kịp thời tháo gỡ khó khăn cho doanh nghiệp, nhà đầu tư theo tinh thần “doanh nghiệp thành công là thành công của chính quyền”."
+    },
+    {
+      "type": "p",
+      "text": "Chúng tôi trân trọng kính mời Quý vị nhà đầu tư, doanh nghiệp đến tìm hiểu, hợp tác và đầu tư tại Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn. Xin kính chúc Quý vị đại biểu sức khỏe, hạnh phúc và thành công. Chúc Diễn đàn thành công tốt đẹp!"
+    },
+    {
+      "type": "center",
+      "text": "**Xin trân trọng cảm ơn!**"
+    }
   ],
   "nguon": [
     "Quyết định số 55/2008/QĐ-TTg ngày 28/4/2008 của Thủ tướng Chính phủ về việc thành lập Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn.",
     "Báo cáo số 642/BC-TCTLN ngày 30/11/2026 của Tổ công tác liên ngành về kết quả hoạt động tháng 11, phương hướng nhiệm vụ tháng 12/2026 (số liệu lũy kế từ ngày 01/01/2026 đến ngày 20/11/2026).",
-    "Báo cáo số 646/BC-BQLKKTCK ngày 02/12/2026 của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn về kết quả thu phí sử dụng công trình kết cấu hạ tầng khu vực cửa khẩu tháng 11/2026."
+    "Báo cáo số 646/BC-BQLKKTCK ngày 02/12/2026 của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn về kết quả thu phí sử dụng công trình kết cấu hạ tầng khu vực cửa khẩu tháng 11/2026.",
+    "Quyết định số 865/QĐ-TTg ngày 17/8/2024 của Thủ tướng Chính phủ phê duyệt Đề án thí điểm xây dựng cửa khẩu thông minh tại đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1119-1120 và đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1088/2-1089 thuộc cặp cửa khẩu quốc tế Hữu Nghị (Việt Nam) - Hữu Nghị Quan (Trung Quốc).",
+    "Báo cáo của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn về tình hình triển khai các dự án thuộc Đề án thí điểm xây dựng cửa khẩu thông minh sử dụng vốn ngoài ngân sách, tại cuộc kiểm tra ngày 04/12/2026 của Phó Chủ tịch UBND tỉnh."
   ]
 }
