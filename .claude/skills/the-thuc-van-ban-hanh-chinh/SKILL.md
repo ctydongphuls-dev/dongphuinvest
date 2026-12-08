@@ -1,102 +1,118 @@
 ---
 name: the-thuc-van-ban-hanh-chinh
-description: Thể thức và cách trình bày văn bản hành chính (báo cáo, công văn, kế hoạch, tờ trình) theo Nghị định 30/2020/NĐ-CP, lấy mẫu từ Báo cáo số 642/BC-TCTLN ngày 30/11/2026 (UBND tỉnh Lạng Sơn – Tổ công tác liên ngành / Ban Quản lý Khu KTCK Đồng Đăng – Lạng Sơn). Dùng mỗi khi soạn, dự thảo, sửa hoặc định dạng lại một văn bản hành chính tiếng Việt — trong Claude Doc hay file .docx/.pdf — kể cả khi người dùng chỉ nói "trình bày giống văn bản 642", "đúng thể thức", "dự thảo báo cáo cho Ban".
+description: Thể thức và cách trình bày văn bản hành chính (báo cáo, công văn, tham luận, bài phát biểu, kế hoạch, tờ trình) theo Nghị định 30/2020/NĐ-CP, lấy chuẩn từ văn bản mẫu của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn (Báo cáo T12.26 tình hình thực hiện các dự án quan trọng; Báo cáo 642/BC-TCTLN). Dùng mỗi khi soạn, dự thảo, sửa hoặc định dạng lại một văn bản tiếng Việt cho Ban — trong Claude Doc hay file .docx/.pdf — kể cả khi người dùng chỉ nói "trình bày đúng thể thức", "giống văn bản mẫu", "dự thảo báo cáo cho Ban", "viết bài phát biểu/tham luận".
 ---
 
-# Thể thức văn bản hành chính (mẫu Báo cáo 642)
+# Thể thức văn bản hành chính của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn
 
-Mọi văn bản hành chính dự thảo cho Ban Quản lý Khu KTCK Đồng Đăng – Lạng Sơn (và các cơ quan thuộc UBND tỉnh Lạng Sơn) trình bày theo khung dưới đây. Số đo lấy từ bản PDF Báo cáo 642/BC-TCTLN và khớp Nghị định 30/2020/NĐ-CP.
+Chuẩn chính là **văn bản mẫu T12.26** (Báo cáo kết quả số liệu các dự án quan trọng, 28/11-04/12/2026). Các số đo dưới đây đo trực tiếp từ file .doc gốc; Báo cáo 642/BC-TCTLN dùng để tham khảo cách chia mục.
 
-## 1. Trang giấy, phông chữ
+## 1. Trang giấy, phông chữ, đoạn
 
-| Thành phần | Quy định |
+| Thành phần | Quy định (mẫu T12) |
 | --- | --- |
-| Khổ giấy | A4 (210 × 297 mm), hướng dọc |
-| Lề | Trên 20 mm · Dưới 20 mm · Trái 30 mm · Phải 20 mm |
-| Phông | Times New Roman, Unicode (TCVN 6909:2001), màu đen |
-| Nội dung | Cỡ 14, căn đều hai bên, thụt đầu dòng 1,27 cm, giãn dòng đơn (single), cách đoạn sau 6 pt |
-| Số trang | Giữa lề trên, cỡ 13, không hiện ở trang 1 |
+| Khổ giấy | A4 (210 × 297 mm), dọc |
+| Lề | Trên 20 · Dưới 20 · Trái 30 · Phải 20 mm; header cách mép 10 mm |
+| Phông | Times New Roman (Unicode), màu đen; cỡ chữ mặc định 14 |
+| Đoạn nội dung | Cỡ 14, **căn đều hai bên**, thụt dòng đầu **1,27 cm (36 pt)**, cách đoạn trước **6 pt**, sau **0 pt**, giãn dòng **1,1 (multiple)** |
+| Số trang | Giữa lề trên, cỡ 13, **không hiện ở trang 1** |
 
-## 2. Phần đầu (bảng 2 cột, không viền)
+## 2. Phần đầu (bảng 2 cột không viền: trái 7,0 cm · phải 10,0 cm)
 
 ```
-        UBND TỈNH LẠNG SƠN                 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
-   BAN QUẢN LÝ KHU KTCK                         Độc lập - Tự do - Hạnh phúc
-   ĐỒNG ĐĂNG - LẠNG SƠN                         ───────────────────
-          ────────
-     Số:      /BC-BQLKKTCK                 Lạng Sơn, ngày    tháng   năm 20..
+     UBND TỈNH LẠNG SƠN               CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+   BAN QUẢN LÝ KHU KTCK                   Độc lập - Tự do - Hạnh phúc
+   ĐỒNG ĐĂNG - LẠNG SƠN                   ─────────────────────
+        ────────
+   Số:       /BC-BQLKKTCK              Lạng Sơn, ngày      tháng 12 năm 2026
 ```
 
-| Ô | Chữ | Cỡ | Kiểu |
-| --- | --- | --- | --- |
-| Cơ quan chủ quản (UBND TỈNH LẠNG SƠN) | IN HOA | 13 | đứng, không đậm |
-| Cơ quan ban hành (BAN QUẢN LÝ KHU KTCK / ĐỒNG ĐĂNG - LẠNG SƠN) | IN HOA | 13 | **đậm**, kẻ đường ngắn liền bên dưới |
-| Quốc hiệu | IN HOA | 13 | **đậm** |
-| Tiêu ngữ "Độc lập - Tự do - Hạnh phúc" | thường, viết hoa chữ đầu cụm | 14 | **đậm**, kẻ đường liền bên dưới dài bằng dòng chữ |
-| Số, ký hiệu ("Số:      /BC-BQLKKTCK") | | 13 | đứng, căn giữa cột trái; để trống số khi là dự thảo |
-| Địa danh, ngày tháng | | 14 | *nghiêng*, căn giữa cột phải; để trống ngày khi là dự thảo |
+| Ô | Cỡ | Kiểu |
+| --- | --- | --- |
+| UBND TỈNH LẠNG SƠN | 13 | IN HOA, đứng |
+| BAN QUẢN LÝ KHU KTCK / ĐỒNG ĐĂNG - LẠNG SƠN (2 dòng) | 13 | IN HOA, **đậm**, đường kẻ ngắn dưới |
+| CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM | 13 | IN HOA, **đậm** |
+| Độc lập - Tự do - Hạnh phúc | 14 | **đậm**, đường kẻ dưới dài bằng dòng chữ |
+| Số:        /BC-BQLKKTCK | 13 | đứng, căn giữa; dự thảo để trống số |
+| Lạng Sơn, ngày    tháng .. năm .... | 13 | *nghiêng*, căn giữa; dự thảo để trống ngày |
 
-Ký hiệu văn bản của Ban: `BC-BQLKKTCK` (báo cáo), `BQLKKTCK-<đơn vị soạn>` (công văn, ví dụ `BQLKKTCK-KH`). Tổ công tác liên ngành: `BC-TCTLN`.
+Ký hiệu: báo cáo `BC-BQLKKTCK`; công văn `BQLKKTCK-<phòng>` (vd. `-KH`); Tổ công tác liên ngành `BC-TCTLN`.
 
-## 3. Tên loại và trích yếu
+## 3. Tên loại, trích yếu, Kính gửi
 
-- **BÁO CÁO** (tên loại): IN HOA, cỡ 14, đậm, căn giữa, cách phần đầu khoảng 1 dòng.
-- Trích yếu: dòng ngay dưới, cỡ 14, **đậm**, căn giữa; bên dưới kẻ một đường liền ngắn (~3–4 cm).
-- Báo cáo **không có "Kính gửi"** (mẫu 642). Chỉ công văn, tờ trình mới có "Kính gửi:".
-- Công văn: không có tên loại; trích yếu "V/v ..." đặt dưới số ký hiệu, cỡ 12–13, đứng.
+- **BÁO CÁO**: IN HOA, cỡ 14, đậm, căn giữa.
+- Trích yếu: cỡ 14, **đậm**, căn giữa, giãn dòng 1,1; kỳ số liệu để trong ngoặc ở cuối, ***đậm nghiêng*** — vd. "(*số liệu từ 28/11 - 04/12/2026*)". Dưới trích yếu một đường kẻ ngắn.
+- **Kính gửi:** có khi báo cáo gửi một cơ quan cụ thể (mẫu T12: "Kính gửi: Văn phòng UBND tỉnh."). Một dòng, căn giữa, cỡ 14, **không đậm**. Khi đó Nơi nhận ghi "- Như trên;" đầu tiên.
+- Báo cáo nội bộ, tổng hợp (kiểu 642) có thể bỏ "Kính gửi"; khi đó Nơi nhận ghi "- UBND tỉnh (b/c);".
 
 ## 4. Nội dung
 
-- Mở đầu: một đoạn căn cứ — "Thực hiện ... (gọi tắt), <cơ quan> báo cáo ... như sau:". Nêu kỳ số liệu nếu có, ví dụ *(số liệu tính từ ngày 21/10/2026-20/11/2026)* in nghiêng.
-- Phân cấp đề mục:
+- Mở đầu bằng các đoạn căn cứ: "Thực hiện ...", "Căn cứ ...", "Trên cơ sở ..., Ban Quản lý báo cáo ... như sau:". Tên viết tắt đặt trong ngoặc, *nghiêng*: "(*Ban Quản lý*)".
+- Đề mục:
 
 | Cấp | Dạng | Trình bày |
 | --- | --- | --- |
-| Phần | `I.` `II.` `III.` | IN HOA, **đậm**, thụt đầu dòng |
-| Mục | `1.` `2.` `3.` | thường, **đậm**, thụt đầu dòng |
+| Phần | `I.` `II.` | IN HOA, **đậm**, thụt dòng đầu |
+| Mục | `1.` `2.` | **đậm** |
 | Tiểu mục | `a)` `b)` | ***đậm nghiêng*** |
-| Ý | `- ` (gạch đầu dòng) | đứng, căn đều, thụt đầu dòng — **không** dùng bullet tự động |
+| Ý | `- ` | đứng, căn đều, thụt dòng đầu, gõ tay, **không** dùng bullet tự động |
 | Ý nhỏ | `+ ` | đứng |
 
-- Trong phần II của báo cáo kiểu 642, mỗi gạch đầu dòng bắt đầu bằng **tên cơ quan làm việc đó** ("- Ban Quản lý ...", "- Sở Công Thương ..."); phần III phương hướng đánh số "1. Ban Quản lý tiếp tục ...".
-- Số liệu chi tiết đưa vào chú thích cuối trang (cỡ 10) hoặc bảng; bảng có viền, chữ cỡ 12, dòng tiêu đề đậm căn giữa, tên bảng đậm căn giữa phía trên.
-- Câu kết: "<Cơ quan> trân trọng báo cáo Ủy ban nhân dân tỉnh./." (dấu "./." cuối văn bản).
+- Bảng: có viền, chữ cỡ 12, dòng tiêu đề đậm căn giữa, tên bảng đậm căn giữa phía trên. Bảng số liệu dài đưa sang phụ lục ("như phụ lục gửi kèm").
+- Câu kết: "Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn kính gửi/kính báo cáo ... xem xét, ...**./.**"
 
-## 5. Phần cuối (bảng 2 cột, không viền)
+## 5. Nguồn trích dẫn: đặt ở CUỐI văn bản
 
-| Cột trái — Nơi nhận | Cột phải — Chữ ký |
+- Trong câu chỉ đặt **số chú thích nhỏ in trên dòng** ngay sau con số hoặc câu cần dẫn: "...giảm 1,1%¹."; "...các nhiệm vụ sau²:". Không ghi "Nguồn: ..." giữa bài.
+- Toàn bộ chú thích dồn xuống **cuối cùng của văn bản**, sau Nơi nhận và chữ ký, dưới một đường kẻ ngắn bên trái, đánh số theo thứ tự xuất hiện:
+  `¹. Báo cáo số 646/BC-BQLKKTCK ngày 02/12/2026 của Ban Quản lý ... về ...`
+- Chú thích cỡ 10, đứng, căn đều, thụt dòng đầu 1,27 cm; số chú thích in trên dòng, sau số là dấu chấm.
+- Một nguồn dùng nhiều lần thì dùng lại cùng một số.
+
+## 6. Phần cuối (bảng 2 cột không viền: trái 10,0 cm · phải 6,5 cm)
+
+| Cột trái: Nơi nhận | Cột phải: Chữ ký |
 | --- | --- |
-| "*Nơi nhận:*" cỡ 12, **đậm nghiêng** | Quyền hạn, chức vụ IN HOA cỡ 13 **đậm** (TRƯỞNG BAN; hoặc "KT. TRƯỞNG BAN" / "PHÓ TRƯỞNG BAN"; Tổ: "TỔ TRƯỞNG") |
-| Mỗi nơi một dòng "- ...;" cỡ 11, đứng | Để trống ~4 dòng cho chữ ký, dấu |
-| Nơi đầu tiên là cấp nhận báo cáo "(b/c)"; dòng cuối "- Lưu: VT, <đơn vị soạn>." | Họ tên người ký cỡ 14 **đậm** |
+| "*Nơi nhận:*" cỡ 12, **đậm nghiêng** | Chức vụ cỡ 13, IN HOA, **đậm**: TRƯỞNG BAN (ký thay: "KT. TRƯỞNG BAN" / "PHÓ TRƯỞNG BAN") |
+| Mỗi nơi một dòng "- ...;" cỡ 11, căn đều | Để trống khoảng 4 dòng cho chữ ký, dấu |
+| Đầu: "- Như trên;" (nếu có Kính gửi). Sau đó các cơ quan liên quan, rồi "- Lãnh đạo BQL, văn phòng, các phòng chuyên môn;". Cuối: "- Lưu: VT, <phòng soạn>." | Họ tên người ký cỡ 14, **đậm** |
 
-Mẫu 642: Nơi nhận = UBND tỉnh (b/c); Các cơ quan thành viên Tổ CTLN; Lãnh đạo Ban; Phòng CM, TTQLCK; Lưu: VT, DN.
+## 7. Tham luận, bài phát biểu
 
-## 6. Cách làm
+- Không có quốc hiệu và số ký hiệu. Đầu bài căn giữa: **THAM LUẬN** (hoặc **BÀI PHÁT BIỂU**), rồi tên bài **đậm**, rồi dòng *(Phát biểu của ... tại ...)* nghiêng, rồi đường kẻ ngắn.
+- Lời xưng hô: "***Kính thưa:*** ..."; "***Thưa toàn thể Diễn đàn!***" (đậm nghiêng).
+- Thân bài chia I., II., III., IV. như báo cáo; các ý lớn mở đầu bằng "***Thứ nhất, ...***" hoặc "***Một là, ...***".
+- Kết bằng dòng căn giữa **Xin trân trọng cảm ơn!**; nguồn trích dẫn để cuối cùng như mục 5.
+
+## 8. Cách làm
 
 ### File Word/PDF
-Viết một file JSON theo mẫu `examples/bao_cao_mau.json`, rồi chạy:
+Viết file JSON theo `examples/bao_cao_mau.json` (báo cáo) hoặc `examples/tham_luan_mau.json` (tham luận), rồi chạy:
 
 ```bash
 python3 .claude/skills/the-thuc-van-ban-hanh-chinh/scripts/make_docx.py spec.json out.docx
 soffice --headless --convert-to pdf out.docx
 ```
 
-Các loại khối trong `noi_dung`: `p` (đoạn), `h1` (I. II.), `h2` (1. 2.), `h3` (a) b)), `dash` (- ), `plus` (+ ), `caption` (tên bảng), `table` (`rows`, tùy chọn `widths_cm`, `total_row`), `note` (nguồn, nghiêng cỡ 12). Trong chữ dùng `**đậm**`, `*nghiêng*`. Sau khi tạo, xuất PDF và xem lại từng trang.
+Các khóa chính: `co_quan_chu_quan`, `co_quan_ban_hanh`, `so_ky_hieu`, `dia_danh_ngay`, `ten_loai`, `trich_yeu`, `phu_de`, `kinh_gui`, `noi_dung`, `cau_ket`, `noi_nhan`, `ky`, `nguon`, `quoc_hieu` (false cho tham luận).
+Các loại khối trong `noi_dung`: `p`, `h1`, `h2`, `h3`, `dash`, `plus`, `center`, `caption`, `table` (`rows`, `widths_cm`, `total_row`).
+Trong chữ: `**đậm**`, `*nghiêng*`, `***đậm nghiêng***`, `[^1]` (số chú thích); nội dung chú thích ghi trong `nguon`.
+Sau khi xuất PDF, xem lại từng trang.
 
 ### Claude Doc
-Claude Doc không có lề/cỡ chữ riêng, nên làm gần đúng:
-- Phông cả doc: `times` (patch `display.textFont` và `headingFont`).
-- Không dùng tiêu đề H1/H2 và dòng byline; bỏ "Kính gửi" với báo cáo.
-- Phần đầu và phần cuối: bảng 2 cột, ô căn giữa, tắt `header` dòng đầu; mỗi dòng trong ô là một paragraph riêng (markdown `<br>` không chạy trong ô — thay ô bằng `as: blocks`).
-- BÁO CÁO, trích yếu, đường kẻ `____`: đoạn đậm, `align: center`.
-- Đề mục I./1. là đoạn **đậm** (bỏ `heading`), phần I. viết IN HOA.
-- Ý là đoạn bắt đầu bằng "- " (gõ `\- ` trong markdown để không thành bullet), `align: justify`.
+Claude Doc không chỉnh được lề và giãn dòng, nên làm gần đúng:
+- Phông cả doc: `times` (patch `display.textFont` và `headingFont`). Không dùng tiêu đề H1/H2 và dòng byline.
+- Phần đầu và phần cuối: bảng 2 cột, ô căn giữa, tắt `header` của dòng đầu. Mỗi dòng trong ô là một paragraph riêng: thay ô bằng `as: blocks`, vì markdown `<br>` không chạy trong ô.
+- Tên loại, trích yếu, Kính gửi, đường kẻ `____`: `align: center`.
+- Đề mục là đoạn **đậm**, không phải heading. Ý là đoạn bắt đầu bằng "- " (gõ `\- ` trong markdown để không thành bullet), `align: justify`.
+- Chú thích: dùng ký tự ¹ ² ³ trong câu. Danh sách "¹. ..." đặt sau bảng ký, dưới dòng `________________`.
 
-## 7. Kiểm tra trước khi giao
-- [ ] Đủ 2 khối đầu (cơ quan | quốc hiệu–tiêu ngữ), số ký hiệu, địa danh–ngày.
-- [ ] Tên loại + trích yếu căn giữa, đậm, có đường kẻ.
+## 9. Kiểm tra trước khi giao
+- [ ] Đủ phần đầu: cơ quan, quốc hiệu, tiêu ngữ, số ký hiệu, địa danh và ngày (riêng tham luận không có).
+- [ ] Tên loại và trích yếu căn giữa, đậm; Kính gửi đúng cơ quan nhận.
+- [ ] Đoạn căn đều, thụt 1,27 cm, cách trước 6 pt, giãn dòng 1,1.
 - [ ] Đề mục đúng cấp I. → 1. → a) → - → +.
+- [ ] Không còn dòng "Nguồn:" giữa bài; mọi nguồn có số chú thích và nằm ở cuối văn bản.
 - [ ] Câu kết có "./.".
-- [ ] Nơi nhận có "(b/c)" ở cấp trên và "Lưu: VT, ...".
-- [ ] Chức danh người ký khớp cơ quan ban hành (Ban → TRƯỞNG BAN; Tổ CTLN → TỔ TRƯỞNG).
+- [ ] Nơi nhận bắt đầu bằng "Như trên;" hoặc "(b/c)" và kết thúc bằng "Lưu: VT, ...".
+- [ ] Chức danh ký khớp cơ quan ban hành.

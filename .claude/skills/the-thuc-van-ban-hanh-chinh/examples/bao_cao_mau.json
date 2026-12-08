@@ -1,65 +1,276 @@
 {
   "co_quan_chu_quan": "UBND TỈNH LẠNG SƠN",
-  "co_quan_ban_hanh": ["BAN QUẢN LÝ KHU KTCK", "ĐỒNG ĐĂNG - LẠNG SƠN"],
+  "co_quan_ban_hanh": [
+    "BAN QUẢN LÝ KHU KTCK",
+    "ĐỒNG ĐĂNG - LẠNG SƠN"
+  ],
   "so_ky_hieu": "Số:          /BC-BQLKKTCK",
   "dia_danh_ngay": "Lạng Sơn, ngày      tháng 12 năm 2026",
   "ten_loai": "BÁO CÁO",
   "trich_yeu": "Tình hình hoạt động, công tác quản lý, điều hành tại các cửa khẩu phục vụ Diễn đàn Xúc tiến đầu tư, mở rộng không gian phát triển mới, thúc đẩy logistics vùng biên",
   "noi_dung": [
-    {"type": "p", "text": "Thực hiện Kế hoạch số 453/KH-UBND ngày 27/11/2026 của UBND tỉnh về phối hợp tổ chức Diễn đàn Xúc tiến đầu tư, mở rộng không gian phát triển mới, thúc đẩy logistics vùng biên (Diễn đàn), Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng – Lạng Sơn (Ban Quản lý) báo cáo như sau:"},
-    {"type": "h1", "text": "I. Tình hình xuất nhập khẩu hàng hóa tháng 11/2026"},
-    {"type": "p", "text": "Tháng 11/2026, lượng xe chở hàng xuất nhập khẩu qua các cửa khẩu trên địa bàn tỉnh tăng 3,8% so với tháng 10/2026; tổng thu phí sử dụng hạ tầng cửa khẩu đạt 77.547,04 triệu đồng, giảm 1,1%."},
-    {"type": "caption", "text": "Lưu lượng phương tiện chở hàng xuất nhập khẩu tháng 11/2026 (trung bình xe/ngày)"},
-    {"type": "table", "widths_cm": [6.0, 2.2, 2.2, 2.2, 3.4], "rows": [
-      ["Cửa khẩu", "Tổng", "Xuất khẩu", "Nhập khẩu", "So với tháng 10/2026"],
-      ["Cửa khẩu quốc tế Hữu Nghị", "934", "193", "741", "giảm 1,2%"],
-      ["Đường chuyên dụng mốc 1088/2-1089 (Tân Thanh)", "668", "167", "501", "tăng 5,1%"],
-      ["Cửa khẩu Chi Ma", "256", "60", "196", "tăng 9,4%"],
-      ["Lối thông quan Cốc Nam mốc 1104-1105", "97", "54", "43", "tăng 16,4%"]
-    ]},
-    {"type": "caption", "text": "Kết quả thu phí sử dụng hạ tầng cửa khẩu"},
-    {"type": "table", "total_row": true, "widths_cm": [4.4, 2.4, 2.0, 2.6, 2.6, 2.0], "rows": [
-      ["Loại phí", "Tháng 11/2026 (triệu đồng)", "So với tháng 10/2026", "Lượt xe tháng 11/2026", "Lũy kế 11 tháng 2026 (triệu đồng)", "So với cùng kỳ 2025"],
-      ["Xe chở hàng xuất nhập khẩu ra, vào cửa khẩu", "55.993,4", "giảm 2,5%", "65.296 (tăng 1,8%)", "676.089,45", "giảm 0,6%"],
-      ["Xe chở hàng sang tải", "11.862,66", "giảm 1,8%", "43.877 (tăng 2%)", "119.589,69", "giảm 13,2%"],
-      ["Xe chở hàng nhập khẩu vào nội địa giao hàng", "9.690,98", "tăng 8,4%", "2.687 (tăng 14,6%)", "140.473,97", "tăng 146,9%"],
-      ["Tổng cộng", "77.547,04", "giảm 1,1%", "", "936.153,11", "tăng 7%"]
-    ]},
-    {"type": "p", "text": "Số phí tháng 11/2026 phải nộp Ngân sách Nhà nước là 69.792,336 triệu đồng; số để lại đơn vị thu phí là 7.754,704 triệu đồng. Lũy kế đến 30/11/2026, tổng số nộp Ngân sách Nhà nước đạt 899.617 triệu đồng, bằng 124,9% dự toán được giao."},
-    {"type": "note", "text": "Nguồn: Báo cáo số 646/BC-BQLKKTCK ngày 02/12/2026 của Ban Quản lý Khu KTCK Đồng Đăng – Lạng Sơn."},
-    {"type": "h1", "text": "II. Kết quả thực hiện nhiệm vụ"},
-    {"type": "p", "text": "Trong tháng 11/2026, Ban Quản lý chủ trì, phối hợp với các cơ quan thành viên Tổ công tác liên ngành thực hiện hỗ trợ công tác quản lý, điều hành hoạt động xuất nhập khẩu hàng hóa tại các cửa khẩu trên địa bàn tỉnh (kiện toàn theo Quyết định số 2516/QĐ-UBND ngày 23/11/2025 của Chủ tịch UBND tỉnh) thực hiện các nhiệm vụ sau."},
-    {"type": "h2", "text": "1. Công tác nắm tình hình, thông tin, tuyên truyền"},
-    {"type": "dash", "text": "Thường xuyên theo dõi, cập nhật tình hình xuất nhập khẩu hàng hóa, lưu lượng phương tiện và diễn biến thông quan tại các khu vực cửa khẩu; kịp thời tham mưu báo cáo định kỳ đầy đủ."},
-    {"type": "dash", "text": "Thông tin về việc điều tiết xe mới nhập khẩu tại Cửa khẩu quốc tế Hữu Nghị; cung cấp thông tin tình hình thông quan, lưu lượng phương tiện để doanh nghiệp, thương nhân chủ động xây dựng kế hoạch xuất nhập khẩu."},
-    {"type": "dash", "text": "Nắm bắt thông tin từ các cửa khẩu đối diện phía Trung Quốc, trong đó có Lệnh số 283 của Tổng cục Hải quan Trung Quốc (hiệu lực từ 01/11/2026) sửa đổi 07 quy định về kiểm tra, kiểm dịch và giám sát hàng hóa xuất nhập khẩu."},
-    {"type": "h2", "text": "2. Công tác quản lý, điều hành, điều tiết và bảo đảm hoạt động thông quan"},
-    {"type": "dash", "text": "Phối hợp linh hoạt với các lực lượng chức năng tại Cửa khẩu quốc tế Hữu Nghị điều tiết, sử dụng một làn dành riêng cho xe xuất khẩu nông sản."},
-    {"type": "dash", "text": "Chủ trì nghiên cứu xây dựng phương án cắt moóc đối với xe AGV tại đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1088/2-1089."},
-    {"type": "dash", "text": "Vận hành thử nghiệm thông quan xe IGV ban đêm tại đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1119-1120; phối hợp với Đồn Biên phòng CKQT Hữu Nghị bảo đảm an ninh trật tự trong phạm vi 50 m từ đường biên giới."},
-    {"type": "dash", "text": "Chủ trì đánh giá hiệu quả sử dụng tạm thời mặt bằng và mức độ ảnh hưởng đến tiến độ Dự án Khách sạn sân golf Hoàng Đồng – Lạng Sơn; đề xuất UBND tỉnh cho phép tiếp tục điều tiết xe chở hàng xuất khẩu qua khu vực này và mở rộng điều tiết với xe rỗng Việt Nam lên nhận hàng theo đề xuất của Công ty CP Hữu Nghị Xuân Cương. Thời gian thực hiện từ 15/11/2026 đến khi Công ty CP Quốc tế Lạng Sơn có kế hoạch thu hồi mặt bằng."},
-    {"type": "dash", "text": "Kết quả thí điểm: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị – Hữu Nghị Quan đạt 860 lượt xe (lũy kế từ 01/01/2026 đạt 5.924 lượt xe); thông quan xe AGV tại khu vực mốc 1088/2-1089 đạt 342 lượt xe (lũy kế 1.785 lượt xe)."},
-    {"type": "h2", "text": "3. Công tác hỗ trợ doanh nghiệp và xử lý các vấn đề phát sinh"},
-    {"type": "dash", "text": "Chủ trì xem xét đề xuất của Công ty CP Đầu tư Thăng Long về giải pháp tháo gỡ khó khăn, điểm nghẽn trong hoạt động xuất nhập cảnh tại khu vực Tân Thanh; ban hành văn bản phúc đáp, đề nghị Công ty tập trung hoàn thiện, đưa vào khai thác hiệu quả các dự án đã được chấp thuận tại Lối thông quan Tân Thanh (khu vực mốc 1090-1091)."},
-    {"type": "dash", "text": "Tiếp nhận, giải quyết hoặc chuyển cấp có thẩm quyền các phản ánh, kiến nghị của doanh nghiệp tại khu vực cửa khẩu."},
-    {"type": "h2", "text": "4. Công tác đối ngoại, trao đổi thông tin với chính quyền và lực lượng chức năng phía Trung Quốc"},
-    {"type": "dash", "text": "Phối hợp làm thêm giờ tại Chi Ma, Tân Thanh; trao đổi thông tin về tình hình xuất nhập khẩu, giao thương hàng hóa hai bên."},
-    {"type": "dash", "text": "Gửi 05 Thư công tác, tổ chức 01 cuộc hội đàm, đón 01 đoàn vào trao đổi về tạo thuận lợi thông quan; chúc mừng Quốc khánh Trung Quốc; thống nhất phương án vận hành thử nghiệm cửa khẩu thông minh với chính quyền địa phương phía Trung Quốc."},
-    {"type": "dash", "text": "Lũy kế từ 01/01/2026 đến 20/11/2026: gửi 50 Thư công tác, tổ chức 09 cuộc hội đàm, đón 06 đoàn vào, tổ chức 03 đoàn ra với các cơ quan liên quan phía Trung Quốc."},
-    {"type": "note", "text": "Nguồn: Báo cáo số 642/BC-TCTLN ngày 30/11/2026 của Tổ công tác liên ngành (số liệu từ 21/10/2026 đến 20/11/2026)."},
-    {"type": "h1", "text": "III. Định hướng phát triển hạ tầng logistics và cửa khẩu thông minh"},
-    {"type": "h2", "text": "1. Định hướng phát triển hạ tầng logistics"},
-    {"type": "dash", "text": "Hoàn thiện hệ thống bãi kiểm tra hàng hóa, bãi chờ xuất nhập khẩu, kho ngoại quan, kho lạnh tại khu vực cửa khẩu và vùng phụ cận."},
-    {"type": "dash", "text": "Phát triển các trung tâm logistics, trạm trung chuyển hàng hóa gắn với cửa khẩu; tiêu biểu là Dự án Bến xe, Trạm trung chuyển hành khách – hàng hóa, địa điểm kiểm tra hàng hóa xuất nhập khẩu của Công ty CP Hữu Nghị Xuân Cương và Công viên Logistics Viettel Lạng Sơn."},
-    {"type": "dash", "text": "Kết nối hạ tầng giao thông giữa cửa khẩu với các trục cao tốc, quốc lộ và đường sắt liên vận, giảm chi phí và thời gian vận chuyển."},
-    {"type": "dash", "text": "Thu hút nhà đầu tư vào hạ tầng khu công nghiệp, kho bãi, dịch vụ logistics trong Khu kinh tế cửa khẩu Đồng Đăng – Lạng Sơn."},
-    {"type": "h2", "text": "2. Xây dựng cửa khẩu thông minh"},
-    {"type": "dash", "text": "Triển khai Đề án thí điểm xây dựng cửa khẩu thông minh: số hóa quy trình quản lý, khai báo, điều tiết phương tiện và thông quan hàng hóa."},
-    {"type": "dash", "text": "Ứng dụng camera, nhận diện biển số, cân điện tử, hệ thống quản lý bãi và cổng thông tin điện tử để giảm thủ tục giấy, rút ngắn thời gian thông quan."},
-    {"type": "dash", "text": "Kết nối, chia sẻ dữ liệu giữa các lực lượng chức năng tại cửa khẩu và với phía Trung Quốc theo thỏa thuận hợp tác."},
-    {"type": "dash", "text": "Kết quả triển khai đến nay: ...... *(bổ sung số liệu, mốc thời gian cụ thể).*"}
+    {
+      "type": "p",
+      "text": "Thực hiện Kế hoạch số 453/KH-UBND ngày 27/11/2026 của UBND tỉnh về phối hợp tổ chức Diễn đàn Xúc tiến đầu tư, mở rộng không gian phát triển mới, thúc đẩy logistics vùng biên (Diễn đàn), Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng – Lạng Sơn (Ban Quản lý) báo cáo như sau:"
+    },
+    {
+      "type": "h1",
+      "text": "I. Tình hình xuất nhập khẩu hàng hóa tháng 11/2026"
+    },
+    {
+      "type": "p",
+      "text": "Tháng 11/2026, lượng xe chở hàng xuất nhập khẩu qua các cửa khẩu trên địa bàn tỉnh tăng 3,8% so với tháng 10/2026; tổng thu phí sử dụng hạ tầng cửa khẩu đạt 77.547,04 triệu đồng, giảm 1,1%[^1]."
+    },
+    {
+      "type": "caption",
+      "text": "Lưu lượng phương tiện chở hàng xuất nhập khẩu tháng 11/2026 (trung bình xe/ngày)"
+    },
+    {
+      "type": "table",
+      "widths_cm": [
+        6.0,
+        2.2,
+        2.2,
+        2.2,
+        3.4
+      ],
+      "rows": [
+        [
+          "Cửa khẩu",
+          "Tổng",
+          "Xuất khẩu",
+          "Nhập khẩu",
+          "So với tháng 10/2026"
+        ],
+        [
+          "Cửa khẩu quốc tế Hữu Nghị",
+          "934",
+          "193",
+          "741",
+          "giảm 1,2%"
+        ],
+        [
+          "Đường chuyên dụng mốc 1088/2-1089 (Tân Thanh)",
+          "668",
+          "167",
+          "501",
+          "tăng 5,1%"
+        ],
+        [
+          "Cửa khẩu Chi Ma",
+          "256",
+          "60",
+          "196",
+          "tăng 9,4%"
+        ],
+        [
+          "Lối thông quan Cốc Nam mốc 1104-1105",
+          "97",
+          "54",
+          "43",
+          "tăng 16,4%"
+        ]
+      ]
+    },
+    {
+      "type": "caption",
+      "text": "Kết quả thu phí sử dụng hạ tầng cửa khẩu"
+    },
+    {
+      "type": "table",
+      "total_row": true,
+      "widths_cm": [
+        4.4,
+        2.4,
+        2.0,
+        2.6,
+        2.6,
+        2.0
+      ],
+      "rows": [
+        [
+          "Loại phí",
+          "Tháng 11/2026 (triệu đồng)",
+          "So với tháng 10/2026",
+          "Lượt xe tháng 11/2026",
+          "Lũy kế 11 tháng 2026 (triệu đồng)",
+          "So với cùng kỳ 2025"
+        ],
+        [
+          "Xe chở hàng xuất nhập khẩu ra, vào cửa khẩu",
+          "55.993,4",
+          "giảm 2,5%",
+          "65.296 (tăng 1,8%)",
+          "676.089,45",
+          "giảm 0,6%"
+        ],
+        [
+          "Xe chở hàng sang tải",
+          "11.862,66",
+          "giảm 1,8%",
+          "43.877 (tăng 2%)",
+          "119.589,69",
+          "giảm 13,2%"
+        ],
+        [
+          "Xe chở hàng nhập khẩu vào nội địa giao hàng",
+          "9.690,98",
+          "tăng 8,4%",
+          "2.687 (tăng 14,6%)",
+          "140.473,97",
+          "tăng 146,9%"
+        ],
+        [
+          "Tổng cộng",
+          "77.547,04",
+          "giảm 1,1%",
+          "",
+          "936.153,11",
+          "tăng 7%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Số phí tháng 11/2026 phải nộp Ngân sách Nhà nước là 69.792,336 triệu đồng; số để lại đơn vị thu phí là 7.754,704 triệu đồng. Lũy kế đến 30/11/2026, tổng số nộp Ngân sách Nhà nước đạt 899.617 triệu đồng, bằng 124,9% dự toán được giao."
+    },
+    {
+      "type": "h1",
+      "text": "II. Kết quả thực hiện nhiệm vụ"
+    },
+    {
+      "type": "p",
+      "text": "Trong tháng 11/2026, Ban Quản lý chủ trì, phối hợp với các cơ quan thành viên Tổ công tác liên ngành thực hiện hỗ trợ công tác quản lý, điều hành hoạt động xuất nhập khẩu hàng hóa tại các cửa khẩu trên địa bàn tỉnh (kiện toàn theo Quyết định số 2516/QĐ-UBND ngày 23/11/2025 của Chủ tịch UBND tỉnh) thực hiện các nhiệm vụ sau[^2]:"
+    },
+    {
+      "type": "h2",
+      "text": "1. Công tác nắm tình hình, thông tin, tuyên truyền"
+    },
+    {
+      "type": "dash",
+      "text": "Thường xuyên theo dõi, cập nhật tình hình xuất nhập khẩu hàng hóa, lưu lượng phương tiện và diễn biến thông quan tại các khu vực cửa khẩu; kịp thời tham mưu báo cáo định kỳ đầy đủ."
+    },
+    {
+      "type": "dash",
+      "text": "Thông tin về việc điều tiết xe mới nhập khẩu tại Cửa khẩu quốc tế Hữu Nghị; cung cấp thông tin tình hình thông quan, lưu lượng phương tiện để doanh nghiệp, thương nhân chủ động xây dựng kế hoạch xuất nhập khẩu."
+    },
+    {
+      "type": "dash",
+      "text": "Nắm bắt thông tin từ các cửa khẩu đối diện phía Trung Quốc, trong đó có Lệnh số 283 của Tổng cục Hải quan Trung Quốc (hiệu lực từ 01/11/2026) sửa đổi 07 quy định về kiểm tra, kiểm dịch và giám sát hàng hóa xuất nhập khẩu."
+    },
+    {
+      "type": "h2",
+      "text": "2. Công tác quản lý, điều hành, điều tiết và bảo đảm hoạt động thông quan"
+    },
+    {
+      "type": "dash",
+      "text": "Phối hợp linh hoạt với các lực lượng chức năng tại Cửa khẩu quốc tế Hữu Nghị điều tiết, sử dụng một làn dành riêng cho xe xuất khẩu nông sản."
+    },
+    {
+      "type": "dash",
+      "text": "Chủ trì nghiên cứu xây dựng phương án cắt moóc đối với xe AGV tại đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1088/2-1089."
+    },
+    {
+      "type": "dash",
+      "text": "Vận hành thử nghiệm thông quan xe IGV ban đêm tại đường chuyên dụng vận chuyển hàng hóa khu vực mốc 1119-1120; phối hợp với Đồn Biên phòng CKQT Hữu Nghị bảo đảm an ninh trật tự trong phạm vi 50 m từ đường biên giới."
+    },
+    {
+      "type": "dash",
+      "text": "Chủ trì đánh giá hiệu quả sử dụng tạm thời mặt bằng và mức độ ảnh hưởng đến tiến độ Dự án Khách sạn sân golf Hoàng Đồng – Lạng Sơn; đề xuất UBND tỉnh cho phép tiếp tục điều tiết xe chở hàng xuất khẩu qua khu vực này và mở rộng điều tiết với xe rỗng Việt Nam lên nhận hàng theo đề xuất của Công ty CP Hữu Nghị Xuân Cương. Thời gian thực hiện từ 15/11/2026 đến khi Công ty CP Quốc tế Lạng Sơn có kế hoạch thu hồi mặt bằng."
+    },
+    {
+      "type": "dash",
+      "text": "Kết quả thí điểm: vận chuyển hàng hóa hai chiều qua cặp cửa khẩu Hữu Nghị – Hữu Nghị Quan đạt 860 lượt xe (lũy kế từ 01/01/2026 đạt 5.924 lượt xe); thông quan xe AGV tại khu vực mốc 1088/2-1089 đạt 342 lượt xe (lũy kế 1.785 lượt xe)."
+    },
+    {
+      "type": "h2",
+      "text": "3. Công tác hỗ trợ doanh nghiệp và xử lý các vấn đề phát sinh"
+    },
+    {
+      "type": "dash",
+      "text": "Chủ trì xem xét đề xuất của Công ty CP Đầu tư Thăng Long về giải pháp tháo gỡ khó khăn, điểm nghẽn trong hoạt động xuất nhập cảnh tại khu vực Tân Thanh; ban hành văn bản phúc đáp, đề nghị Công ty tập trung hoàn thiện, đưa vào khai thác hiệu quả các dự án đã được chấp thuận tại Lối thông quan Tân Thanh (khu vực mốc 1090-1091)."
+    },
+    {
+      "type": "dash",
+      "text": "Tiếp nhận, giải quyết hoặc chuyển cấp có thẩm quyền các phản ánh, kiến nghị của doanh nghiệp tại khu vực cửa khẩu."
+    },
+    {
+      "type": "h2",
+      "text": "4. Công tác đối ngoại, trao đổi thông tin với chính quyền và lực lượng chức năng phía Trung Quốc"
+    },
+    {
+      "type": "dash",
+      "text": "Phối hợp làm thêm giờ tại Chi Ma, Tân Thanh; trao đổi thông tin về tình hình xuất nhập khẩu, giao thương hàng hóa hai bên."
+    },
+    {
+      "type": "dash",
+      "text": "Gửi 05 Thư công tác, tổ chức 01 cuộc hội đàm, đón 01 đoàn vào trao đổi về tạo thuận lợi thông quan; chúc mừng Quốc khánh Trung Quốc; thống nhất phương án vận hành thử nghiệm cửa khẩu thông minh với chính quyền địa phương phía Trung Quốc."
+    },
+    {
+      "type": "dash",
+      "text": "Lũy kế từ 01/01/2026 đến 20/11/2026: gửi 50 Thư công tác, tổ chức 09 cuộc hội đàm, đón 06 đoàn vào, tổ chức 03 đoàn ra với các cơ quan liên quan phía Trung Quốc."
+    },
+    {
+      "type": "h1",
+      "text": "III. Định hướng phát triển hạ tầng logistics và cửa khẩu thông minh"
+    },
+    {
+      "type": "h2",
+      "text": "1. Định hướng phát triển hạ tầng logistics"
+    },
+    {
+      "type": "dash",
+      "text": "Hoàn thiện hệ thống bãi kiểm tra hàng hóa, bãi chờ xuất nhập khẩu, kho ngoại quan, kho lạnh tại khu vực cửa khẩu và vùng phụ cận."
+    },
+    {
+      "type": "dash",
+      "text": "Phát triển các trung tâm logistics, trạm trung chuyển hàng hóa gắn với cửa khẩu; tiêu biểu là Dự án Bến xe, Trạm trung chuyển hành khách – hàng hóa, địa điểm kiểm tra hàng hóa xuất nhập khẩu của Công ty CP Hữu Nghị Xuân Cương và Công viên Logistics Viettel Lạng Sơn."
+    },
+    {
+      "type": "dash",
+      "text": "Kết nối hạ tầng giao thông giữa cửa khẩu với các trục cao tốc, quốc lộ và đường sắt liên vận, giảm chi phí và thời gian vận chuyển."
+    },
+    {
+      "type": "dash",
+      "text": "Thu hút nhà đầu tư vào hạ tầng khu công nghiệp, kho bãi, dịch vụ logistics trong Khu kinh tế cửa khẩu Đồng Đăng – Lạng Sơn."
+    },
+    {
+      "type": "h2",
+      "text": "2. Xây dựng cửa khẩu thông minh"
+    },
+    {
+      "type": "dash",
+      "text": "Triển khai Đề án thí điểm xây dựng cửa khẩu thông minh: số hóa quy trình quản lý, khai báo, điều tiết phương tiện và thông quan hàng hóa."
+    },
+    {
+      "type": "dash",
+      "text": "Ứng dụng camera, nhận diện biển số, cân điện tử, hệ thống quản lý bãi và cổng thông tin điện tử để giảm thủ tục giấy, rút ngắn thời gian thông quan."
+    },
+    {
+      "type": "dash",
+      "text": "Kết nối, chia sẻ dữ liệu giữa các lực lượng chức năng tại cửa khẩu và với phía Trung Quốc theo thỏa thuận hợp tác."
+    },
+    {
+      "type": "dash",
+      "text": "Kết quả triển khai đến nay: ...... *(bổ sung số liệu, mốc thời gian cụ thể).*"
+    }
   ],
-  "cau_ket": "Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng – Lạng Sơn trân trọng báo cáo Ủy ban nhân dân tỉnh./.",
-  "noi_nhan": ["UBND tỉnh (b/c);", "Sở Công Thương, Sở Tài chính;", "Lãnh đạo Ban;", "Các phòng chuyên môn;", "Lưu: VT, KH."],
-  "ky": {"quyen_han_chuc_vu": ["TRƯỞNG BAN"], "ho_ten": ""}
+  "cau_ket": "Ban Quản lý Khu kinh tế cửa khẩu Đồng Đăng - Lạng Sơn kính báo cáo Ủy ban nhân dân tỉnh xem xét, chỉ đạo./.",
+  "noi_nhan": [
+    "Như trên;",
+    "Sở Công Thương, Sở Tài chính;",
+    "Lãnh đạo Ban, văn phòng, các phòng chuyên môn;",
+    "Lưu: VT, KH."
+  ],
+  "ky": {
+    "quyen_han_chuc_vu": [
+      "TRƯỞNG BAN"
+    ],
+    "ho_ten": ""
+  },
+  "kinh_gui": "Ủy ban nhân dân tỉnh Lạng Sơn.",
+  "nguon": [
+    "Báo cáo số 646/BC-BQLKKTCK ngày 02/12/2026 của Ban Quản lý Khu KTCK Đồng Đăng - Lạng Sơn về kết quả thu phí sử dụng công trình kết cấu hạ tầng khu vực cửa khẩu tháng 11/2026.",
+    "Báo cáo số 642/BC-TCTLN ngày 30/11/2026 của Tổ công tác liên ngành về kết quả hoạt động tháng 11, phương hướng nhiệm vụ tháng 12/2026 (số liệu từ ngày 21/10/2026 đến ngày 20/11/2026)."
+  ]
 }
